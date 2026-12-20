@@ -1,0 +1,13 @@
+<!-- À placer dans <application> de AndroidManifest.xml.
+     Le lanceur devient l'entrée LAUNCHER ; MainActivity ne garde que le filtre USB. -->
+<activity android:name="com.dishii.soh.LauncherActivity"
+    android:label="@string/app_name"
+    android:exported="true"
+    android:screenOrientation="landscape"
+    android:configChanges="orientation|screenSize|keyboardHidden"
+    android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+</activity>
